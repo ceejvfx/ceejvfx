@@ -57,12 +57,13 @@ public class Carl {
 
 **My Android apps** — free, lightweight, and made for the whole world, not just flagship phones. Get them all through the Hub:
 
-- **[CJ Hub](https://github.com/ceejvfx/cjhub)** — One small doorway to every app below: browse, download, verify, and update them in one place. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.12/CJHub.apk) · v0.12)
+- **[CJ Hub](https://github.com/ceejvfx/cjhub)** — One small doorway to every app below: browse, download, verify, and update them in one place. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hub-v0.27/CJHub.apk) · v0.27)
+- **[AmpCheck by CJVFX](https://github.com/ceejvfx/ceejvfx-apps)** — See how fast your phone is really charging: live mA graph, watts estimate, battery health, and named charger tests. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ampcheck-v0.2.1/AmpCheck.apk) · v0.2.1)
 - **[Wake by CJVFX](https://github.com/ceejvfx/wake)** — Wake up at your stop: GPS alarm, road route with turn-by-turn, offline maps, and missed-stop rescue. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/wake-v0.9/Wake.apk) · v0.9)
 - **[Dupe by CJVFX](https://github.com/ceejvfx/dupe)** — Finds exact copies of the same file and removes the extras safely, plus a Clean names tab. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/dupe-v0.10/Dupe.apk) · v0.10)
-- **[Hatch by CJVFX](https://github.com/ceejvfx/hatch)** — Extracts huge ZIP archives on low-storage phones, freeing space as it goes instead of needing double. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.6/Hatch.apk) · v0.6)
-- **[Pack by CJVFX](https://github.com/ceejvfx/pack)** — Packs a game's data and OBB folders into one verified archive, so game data can be shared instead of re-downloaded. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.6/Pack.apk) · v0.6)
-- **[K-Task ZJ](https://github.com/ceejvfx/ktaskzj)** — A Greenify-style app hibernator with Root, Shizuku, and no-root modes, with real memory numbers. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.7/KTaskZJ.apk) · v0.7)
+- **[Hatch by CJVFX](https://github.com/ceejvfx/hatch)** — Extracts huge ZIP archives on low-storage phones, freeing space as it goes instead of needing double. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/hatch-v0.18/Hatch.apk) · v0.18)
+- **[Pack by CJVFX](https://github.com/ceejvfx/pack)** — Packs a game's data and OBB folders into one verified archive, so game data can be shared instead of re-downloaded. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/pack-v0.19/Pack.apk) · v0.19)
+- **[K-Task by CJVFX](https://github.com/ceejvfx/ktask)** — Hibernate background apps and keep your phone fast, with Root, Shizuku, and no-root modes and real memory numbers. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/ktaskzj-v0.20/KTask.apk) · v0.20)
 - **[Gx Galaxy](https://github.com/ceejvfx/gxgalaxy)** by **ZGDNEXT** *(in development)* — My own game space: a floating in-game toolbox, a true FPS meter, and a profile for every game. ([Download](https://github.com/ceejvfx/ceejvfx-apps/releases/download/gxgalaxy-v0.13/GxGalaxy.apk) · v0.13)
 
 All downloads also live in the storefront repo: **[ceejvfx-apps](https://github.com/ceejvfx/ceejvfx-apps)**.
